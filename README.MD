@@ -1,14 +1,5 @@
 # TP3 - SIA - Grupo 1
 
-Experimentos de aprendizaje supervisado con perceptrones simples y multicapa. Los ejercicios van desde aprender las tablas de AND y XOR hasta reconocer dígitos de MNIST. Las métricas y matrices de confusión permiten ver qué ejemplos generaliza cada red y qué dígitos confunde.
-
-```mermaid
-flowchart TD
-    D["Tablas lógicas, datos numéricos o imágenes"] --> T["Entrenamiento del perceptrón"]
-    T --> P["Predicciones sobre ejemplos de prueba"]
-    P --> E["Error, exactitud o matriz de confusión"]
-```
-
 ## Requisitos
 
 - Python 3.8 o superior
